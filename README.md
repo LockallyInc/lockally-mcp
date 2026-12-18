@@ -19,7 +19,7 @@ This repository holds the connection guides, the registry entry, an agent skill 
 
 - A Lockally account with a workspace and at least one mailbox on your own domain. Any plan, including Free. Sign up at [lockally.com](https://lockally.com).
 - To sign in with OAuth: the email and password you use for Lockally webmail or the dashboard, plus your two-step code if you have one switched on.
-- Or, for clients that take a header instead of OAuth: a Lockally API key with the `inboxes:read` scope, plus `inboxes:write` if the assistant should be able to reply. Create one in the dashboard under API Keys and grant it the mailboxes it may use.
+- Or, for clients that take a header instead of OAuth: a Lockally API key with the `inboxes:read` scope, plus `inboxes:draft` if the assistant should propose replies and new emails for a person to approve, and `inboxes:write` if it should be able to send. Create one in the dashboard under API Keys and grant it the mailboxes it may use.
 
 ## Connect
 
